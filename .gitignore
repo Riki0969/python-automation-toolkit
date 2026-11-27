@@ -1,0 +1,27 @@
+# Secrets
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Script outputs
+.site_monitor_state.json
+*.log
+merged.*
+report.md
+report.json
+!examples/**
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

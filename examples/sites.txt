@@ -1,0 +1,4 @@
+# One site per line: URL [optional keyword that must appear in the page]
+https://example.com Example Domain
+https://www.python.org
+https://httpbin.org/status/503

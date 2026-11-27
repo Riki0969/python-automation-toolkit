@@ -1,0 +1,10 @@
+# csv_merge.py
+pandas>=2.2,<4
+openpyxl>=3.1,<4
+
+# site_monitor.py
+requests>=2.32,<3
+
+# folder_backup.py (only needed for the matching destination type)
+boto3>=1.35,<2      # s3://
+paramiko>=3.5,<5    # sftp://
