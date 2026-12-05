@@ -253,7 +253,7 @@ python-automation-toolkit/
 ## Need a custom automation?
 
 I write Python scripts that save hours of manual work: data cleaning, reports, monitoring, backups, API integrations.
-Contact me on [Fiverr](https://www.fiverr.com/YOUR_FIVERR_USERNAME) or [Upwork](https://www.upwork.com/freelancers/YOUR_UPWORK_ID).
+Contact me on [Fiverr](https://www.fiverr.com/matrix0393) or [Upwork](https://www.upwork.com/freelancers/~01a4c7bf7079392d3d).
 
 ## License
 
