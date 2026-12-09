@@ -1,6 +1,6 @@
 # python-automation-toolkit
 
-[![ci](https://github.com/Riki0969/python-automation-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Riki0969/python-automation-toolkit/actions/workflows/ci.yml)
+[![ci](https://github.com/riccardocosta-dev/python-automation-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/riccardocosta-dev/python-automation-toolkit/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Ruff](https://img.shields.io/badge/lint-ruff-D7FF64?logo=ruff&logoColor=black)
 ![mypy strict](https://img.shields.io/badge/types-mypy%20strict-2A6DB2)
@@ -24,7 +24,7 @@ Each script is a single file with a clear command-line interface (`argparse`), l
 - Dependencies in [`requirements.txt`](requirements.txt): `pandas`, `openpyxl`, `requests`, and `boto3` / `paramiko` only if you back up to S3 / SFTP
 
 ```bash
-git clone https://github.com/Riki0969/python-automation-toolkit.git
+git clone https://github.com/riccardocosta-dev/python-automation-toolkit.git
 cd python-automation-toolkit
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -246,9 +246,9 @@ python-automation-toolkit/
 
 ## Related projects
 
-- [vps-setup-checklist](https://github.com/Riki0969/vps-setup-checklist): where these scripts fit in a complete VPS setup
-- [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack): its volume backups pair well with `folder_backup.py` for off-site copies
-- [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening): secure the server these scripts run on
+- [vps-setup-checklist](https://github.com/riccardocosta-dev/vps-setup-checklist): where these scripts fit in a complete VPS setup
+- [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack): its volume backups pair well with `folder_backup.py` for off-site copies
+- [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening): secure the server these scripts run on
 
 ## Need a custom automation?
 
